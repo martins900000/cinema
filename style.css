@@ -1,0 +1,102 @@
+body {
+    /* tira as bordas padrões */
+    margin: 0;
+}
+
+/* estilo do cabeçalho */
+header {
+ background-color: black;
+ color: blueviolet;
+ /* coloca os textos na mesma linha */
+ display: flex;
+ justify-content: space-around;
+ padding: 1em;
+ /* permite em tela pequena */
+ flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: rgb(165, 2, 230);
+}
+/* só os links dentro da nav */
+nav a {
+    color: rgb(127, 204, 255);
+    /* tira o sublilhado */
+    text-decoration: none;
+    margin-left: 50px;
+    font-size: 30px;
+}
+.BANNER {
+    background: url('https://i.ytimg.com/vi/A-_RzwsMs4Q/maxresdefault.jpg') CENTER/COVER;
+    height: 800PX;
+}
+
+.section-title{
+    font-size: 1.em;
+    padding: 20px;
+    font-family: "Pangolin", cursive;
+    color: black;
+}
+
+/* grande de filmes */
+.movie-grid {
+    display: grid;
+    /* colunas adaptáveis com mínimo 450px */
+    grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
+    gap: 20PX;
+    padding: 40PX;
+
+
+}
+
+/* filme */
+.movie-card{
+background-color: rgb(241, 243, 245);
+border-radius: 10px;
+text-align: center;
+/* para posicionar o rating */
+position: relative;
+overflow: hidden;
+}
+
+/* imagem do filme */
+.movie-card img {
+    height: 650px;
+    width: 100%; /* ocupa a largura total */
+    /* ocupa todo o espaço */
+    object-fit: cover;
+}
+/* título do filme */
+.movie-card h3 {
+    font-size: 1.1em;
+    margin: 10px 0 5px;
+
+}
+/* nota do filme */ 
+.rating {
+    /* posicionar em relação ao cartão  */
+    position: absolute;
+    /* distância do topo do cartão */
+    top: 10px;
+    /* distância da esquerda do cartão */
+    left: 10px;
+    background-color: aliceblue;
+    padding: 5px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 1em;
+
+
+
+}
+
+/* ano do filme */
+.movie-card span{
+    display: block;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    margin-bottom: 10px;
+}
+
